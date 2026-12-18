@@ -53,7 +53,7 @@
 ## 📊 GitHub Stats
 
 <!-- STREAK-START -->
-> 🔥 **Current Streak:** 7 days &nbsp;|&nbsp; ⚡ **Longest:** 23 days &nbsp;|&nbsp; 📅 **Last 365 days:** 960 &nbsp;|&nbsp; 🗂️ **All time:** 1072 &nbsp;|&nbsp; 🕒 *Updated: 2026-12-17*
+> 🔥 **Current Streak:** 8 days &nbsp;|&nbsp; ⚡ **Longest:** 23 days &nbsp;|&nbsp; 📅 **Last 365 days:** 962 &nbsp;|&nbsp; 🗂️ **All time:** 1074 &nbsp;|&nbsp; 🕒 *Updated: 2026-12-18*
 <!-- STREAK-END -->
 
 ## 🧠 LeetCode Stats  
